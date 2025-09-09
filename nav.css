@@ -1,0 +1,107 @@
+.main-nav {
+  background-color: #44b;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-family: sans-serif;
+}
+
+.nav-link1 {
+  display: flex;
+  justify-content: space-between;
+  flex-basis: 25%;
+  color: white;
+}
+
+.nav-link2 {
+  display: flex;
+  justify-content: space-between;
+  flex-basis: 15%;
+  color: white;
+}
+
+/* remove underlines */
+.nav-link1 a {
+  text-decoration: none; /* removes underlines from link */
+  color: white;
+}
+.nav-link2 a {
+  text-decoration: none; /* removes underlines from linke */
+  color: white;
+}
+
+/* Remove bullet points and make them line */
+ul {
+  list-style: none;
+  padding-left: 1rem;
+}
+
+ul li {
+  position: relative;
+  padding-left: 0.5rem;
+}
+ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px; /* thickness of the line */
+  background-color: white; /* color of the line */
+}
+
+/* second nav with search bar */
+
+.second-nav {
+  display: flex;
+  justify-content: space-between;
+}
+/* add font size on qwirty */
+.qwirty-nav {
+  font-size: 28px;
+}
+/* add color on*/
+.qwirty-nav p {
+  color: blue;
+}
+
+.finance-ul {
+  display: flex;
+  background-color: red;
+  margin: 2rem;
+  max-width: 400px;
+  padding: 1rem 2rem;
+}
+
+.finance-ul p {
+  color: white;
+}
+
+/* search bar formating */
+.search-bar {
+  display: flex;
+  align-items: center;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.search-bar input {
+  flex: 1;
+  width: 1000px;
+  padding: 0.5rem 1rem;
+  border: 2px solid #ccc;
+  border-radius: 25px 0 0 25px;
+  outline: none;
+  font-size: 2rem;
+}
+
+.search-bar .search-btn {
+  padding: 0.5rem 1rem;
+  border: 2px solid #ccc;
+  border-left: none;
+  background: #44b;
+  color: white;
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+  font-size: 2rem; /* makes magnifying glass bigger */
+}

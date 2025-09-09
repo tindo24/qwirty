@@ -1,0 +1,106 @@
+.layout {
+  display: flex; /* place aside and main side by side */
+  min-height: 100vh; /* full height of viewport */
+}
+.side-nav {
+  width: 200px; /* adjust sidebar width */
+  height: 100vh; /* full height */
+  padding: 20px;
+}
+
+.side-nav ul {
+  list-style: none; /* remove bullets */
+  padding: 0;
+  margin: 0;
+}
+.side-nav li {
+  background-color: #44b; /* each li gets background */
+  margin-bottom: 4px; /* small space between tabs */
+  border-radius: 4px;
+}
+.side-nav a {
+  display: block;
+  padding: 12px 16px;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+/* MAIN PRODUCT PAGE*/
+
+/* product Header*/
+.product h2 {
+  background-color: #44b;
+  padding: 20px;
+  color: white;
+  margin-top: 0;
+}
+
+.products {
+  flex: 1;
+  width: 500px;
+  justify-content: space-between;
+  background: #fff;
+}
+.products ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.product {
+  /* add a border */
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+}
+
+/* image to be same as product size */
+.product figure {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* ensures image doesn't overflow the card */
+}
+
+.product img {
+  width: 100%; /* fill the width of the product card */
+  height: auto; /* keep aspect ratio */
+  display: block; /* remove default inline spacing */
+  border-radius: 5px; /* rounded corners for the image */
+}
+
+.product-footer {
+  display: grid;
+  grid-template-columns: auto 1fr auto; /* Price label, value, button */
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: #44b;
+  color: white;
+  width: 100%; /* ensures footer fills the product width */
+  box-sizing: border-box; /* include padding in the width */
+  border-radius: 0 0 8px 8px; /* optional: rounded bottom corners */
+}
+.product-footer button.material {
+  font-size: 1.2rem; /* size of the cart icon */
+  width: 40px; /* width of the circle */
+  height: 40px; /* height of the circle */
+  padding: 0; /* remove inner padding */
+  border-radius: 50%; /* makes it circular */
+  border: none; /*  remove border */
+  background-color: purple; /* button color */
+  color: white; /* icon color */
+  display: flex; /* center the icon */
+  align-items: center;
+  justify-content: center;
+  cursor: pointer; /* pointer on hover */
+  transition: background 0.3s;
+}
+.price {
+  display: contents;
+}
