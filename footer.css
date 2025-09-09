@@ -1,0 +1,31 @@
+.site-footer {
+  display: flex;
+  justify-content: center;
+  background-color: #44b;
+  color: white;
+  padding: 20px;
+}
+
+.footer-column {
+  justify-content: center;
+  margin: 10px;
+}
+
+.footer-column h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: opx;
+}
+.footer-column a {
+  color: white;
+  text-decoration: none;
+}

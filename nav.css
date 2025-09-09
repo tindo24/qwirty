@@ -11,6 +11,7 @@
   justify-content: space-between;
   flex-basis: 25%;
   color: white;
+  margin-right: 1px;
 }
 
 .nav-link2 {
@@ -60,17 +61,17 @@ ul li::before {
 .qwirty-nav {
   font-size: 28px;
 }
-/* add color on*/
+/* add color on qwirty*/
 .qwirty-nav p {
-  color: blue;
+  color: #44b;
 }
 
 .finance-ul {
   display: flex;
   background-color: red;
-  margin: 2rem;
+  margin-right: 0;
   max-width: 400px;
-  padding: 1rem 2rem;
+  padding: 0.5rem 2rem;
 }
 
 .finance-ul p {
